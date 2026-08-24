@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --color-gold-500: #d4af37;
+  --color-gold-600: #c19b2e;
+  --color-charcoal-900: #2d2f31;
+  --color-charcoal-800: #3a3c3e;
+  --color-ivory: #faf8f5;
+  --color-accent-green: #4a5d4e;
+
+  --font-display: 'Cormorant Garamond', serif;
+  --font-body: 'Montserrat', sans-serif;
+}
+
+@layer base {
+  body {
+    @apply font-body bg-ivory text-charcoal-900 antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display text-charcoal-900;
+  }
+}

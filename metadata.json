@@ -1,0 +1,6 @@
+{
+  "name": "Hotel Desderia Demo",
+  "description": "A premium African contemporary hospitality sales demo for Hotel Desderia in Mbeya, Tanzania.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
