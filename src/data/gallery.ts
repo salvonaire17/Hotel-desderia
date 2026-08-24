@@ -9,7 +9,7 @@ export interface GalleryImage {
 export const gallery: GalleryImage[] = [
   {
     id: 'g1',
-    url: 'https://images.unsplash.com/photo-1582719508461-905c673771fd?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80',
+    url: 'https://images.unsplash.com/photo-1540541338287-41700207dee6?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80',
     category: 'Hotel & Grounds',
     alt: 'Hotel Exterior and Grounds',
   },

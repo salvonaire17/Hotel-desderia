@@ -21,7 +21,7 @@ export function About() {
             </div>
           </div>
           <div className="aspect-[4/5]">
-             <img src="https://images.unsplash.com/photo-1582719508461-905c673771fd?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Hotel exterior" className="w-full h-full object-cover" />
+             <img src="https://images.unsplash.com/photo-1540541338287-41700207dee6?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Hotel exterior" className="w-full h-full object-cover" />
           </div>
         </div>
 
